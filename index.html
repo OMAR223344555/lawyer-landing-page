@@ -37,19 +37,36 @@ input,select,textarea{font:inherit;padding:11px 14px;border:1px solid #c9dede;bo
 .ok{display:none;background:#e3f6ea;color:#176a37;padding:12px;border-radius:10px}
 footer{background:var(--d);color:#cfe8ea;padding:28px 0;text-align:center;font-size:.9rem}
 @media(max-width:700px){nav ul{display:none}.hero h1{font-size:1.9rem}}
+
+.hero{position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 2px,transparent 2px 22px)}
+.hero .w{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.seal{font-size:9rem;text-align:center;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.badges span{border:1px solid rgba(255,255,255,.4);padding:4px 14px;border-radius:99px;font-size:.88rem}
+.card{transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(20,35,59,.14)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.steps .card b{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--d);color:#fff;margin-bottom:8px}
+details{background:#fff;border:1px solid #e6e0d2;border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--d)}details p{margin-top:8px;color:#4a5668}
+.cta{background:var(--d);color:#fff;text-align:center;padding:44px 0}.cta h2{color:#fff;margin-bottom:10px}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+.nav2{box-shadow:0 2px 14px rgba(20,35,59,.08)}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}.seal{font-size:6rem}}
 </style>
 </head>
 <body>
 <header><div class="w"><nav>
 <a class="logo" href="#">⚖️ مكتب العدل</a>
-<ul><li><a href="#services">مجالات الممارسة</a></li><li><a href="#doctors">الفريق</a></li><li><a href="#prices">الأتعاب</a></li><li><a href="#book">طلب استشارة</a></li><li><a href="#contact">تواصل معنا</a></li></ul>
+<ul><li><a href="#services">مجالات الممارسة</a></li><li><a href="#doctors">الفريق</a></li><li><a href="#process">كيف نعمل</a></li><li><a href="#prices">الأتعاب</a></li><li><a href="#faq">أسئلة شائعة</a></li><li><a href="#book">طلب استشارة</a></li><li><a href="#contact">تواصل معنا</a></li></ul>
 <a class="btn" href="#book">اطلب استشارة</a>
 </nav></div></header>
 
 <div class="hero"><div class="w">
-<h1>حقك محفوظ بخبرة قانونية تثق بها</h1>
+<div><h1>حقك محفوظ بخبرة قانونية تثق بها</h1>
 <p>استشارات وتمثيل قانوني في القضايا المدنية والتجارية والأسرة والعمل، بسرية تامة ومتابعة واضحة لكل قضية.</p>
 <a class="btn" href="#book">اطلب استشارتك</a>
+<div class="badges"><span>سرية تامة</span><span>رد خلال 24 ساعة</span><span>متابعة لكل قضية</span></div></div><div class="seal">⚖️</div>
 </div></div>
 
 <section id="services"><div class="w"><h2>مجالات الممارسة</h2><div class="grid">
@@ -72,6 +89,18 @@ footer{background:var(--d);color:#cfe8ea;padding:28px 0;text-align:center;font-s
 <div class="card"><h3>التقاضي</h3><p>حسب طبيعة القضية</p></div>
 </div></div></section>
 
+<section id="process"><div class="w"><h2>كيف نعمل</h2><div class="steps">
+<div class="card rv"><b>1</b><h3>طلب الاستشارة</h3><p>ترسل ملخصا لموضوعك عبر النموذج.</p></div>
+<div class="card rv"><b>2</b><h3>دراسة المستندات</h3><p>نراجع الأوراق ونحدد الموقف القانوني.</p></div>
+<div class="card rv"><b>3</b><h3>خطة واضحة</h3><p>نشرح الخيارات والتكلفة والمدة المتوقعة.</p></div>
+<div class="card rv"><b>4</b><h3>التنفيذ والمتابعة</h3><p>نمثلك ونوافيك بكل تطور في القضية.</p></div>
+</div></div></section>
+<section id="faq" class="alt"><div class="w"><h2>أسئلة شائعة</h2>
+<details><summary>هل الاستشارة الأولى سرية؟</summary><p>نعم، كل ما تشاركه معنا محمي بسرية المهنة.</p></details>
+<details><summary>كم تستغرق القضية؟</summary><p>تختلف حسب نوع القضية والمحكمة، ونعطيك تقديرا واضحا بعد دراسة المستندات.</p></details>
+<details><summary>ما المستندات المطلوبة؟</summary><p>صور العقود والمراسلات والأحكام السابقة إن وجدت وبطاقة الرقم القومي.</p></details>
+<details><summary>هل يمكن الاستشارة عن بعد؟</summary><p>نعم، عبر الهاتف أو مكالمة فيديو بعد تحديد موعد.</p></details>
+</div></section>
 <section id="book" class="alt"><div class="w"><h2>اطلب استشارة</h2>
 <form id="f">
 <input name="n" placeholder="الاسم" required>
@@ -96,6 +125,9 @@ document.getElementById('f').addEventListener('submit',function(e){
 e.preventDefault();var f=e.target,o=document.getElementById('ok');
 o.textContent='تم استلام طلب الاستشارة يا '+f.n.value+' بتاريخ '+f.d.value+'. سنتصل بك للتأكيد.';
 o.style.display='block';f.reset();});
+var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting)x.target.classList.add("in")})},{threshold:.15});
+document.querySelectorAll(".card,details").forEach(function(c){c.classList.add("rv");io.observe(c)});
+window.addEventListener("scroll",function(){document.querySelector("header").classList.toggle("nav2",scrollY>10)});
 </script>
 </body>
 </html>
